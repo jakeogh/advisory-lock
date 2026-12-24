@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "advisory_lock"
-version = "1!0.0.1788850242"
+version = "1!0.0.1798150499"
 description = "Context manager for fcntl advisory locks"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
